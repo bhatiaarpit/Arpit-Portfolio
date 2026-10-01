@@ -26,7 +26,7 @@ const Logo = () => (
       }}
     />
     <span className="text-sm font-medium tracking-wide text-graphite-ink">
-      Arpit Bhatia
+      ARPIT
     </span>
   </span>
 );

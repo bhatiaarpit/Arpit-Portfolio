@@ -2,15 +2,20 @@ import ProjectSection from "../components/projectSection.jsx";
 
 const MyWorkSection = () => {
   return (
-    <section id="work-section" className="pt-24 pb-20">
-      <div className="mx-auto max-w-5xl px-5 sm:px-6">
-        <p className="text-xs uppercase tracking-[0.16em] text-graphite-faint">Projects</p>
-        <h1 className="mt-3 font-serif text-4xl text-graphite-ink sm:text-5xl">
+    <div className="bg-graphite px-5 py-20 text-[#E4F1E5] sm:px-8 md:px-10 md:py-28">
+      <div className="max-w-6xl">
+        <p className="flex items-center gap-4 text-[11px] font-semibold uppercase tracking-[0.3em] text-[#BAF0BC] sm:text-xs">
+          <span className="h-px w-8 bg-[#BAF0BC]/70 sm:w-12" />
+          Projects
+        </p>
+        <h2 className="hero-display mt-5 text-[clamp(2rem,6.5vw,5.5rem)] leading-[0.98] text-[#E4F1E5]">
           All projects
-        </h1>
-        <div className="mt-10"><ProjectSection /></div>
+        </h2>
+        <div className="mt-10 md:mt-14">
+          <ProjectSection />
+        </div>
       </div>
-    </section>
+    </div>
   );
 };
 

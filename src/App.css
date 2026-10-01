@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -13,11 +14,69 @@
   --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
 }
 
-:root {
-  --font-satoshi: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-space: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-clash: "Instrument Serif", ui-serif, Georgia, serif;
-  color-scheme: dark;
+@font-face {
+  font-family: "Might";
+  src: url("./assets/Might.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Song";
+  src: url("./assets/Song.otf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/*
+  IMPORTANT: these resets live in @layer base on purpose.
+  Un-layered `a { color: inherit }` beats every Tailwind utility (utilities are
+  layered), which is why the "See my work" text was rendering light on the mint
+  button instead of dark.
+*/
+@layer base {
+  :root {
+    --font-satoshi: var(--font-sans);
+    --font-space: var(--font-sans);
+    --font-clash: var(--font-serif);
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: #101010;
+    color: #f4f4f4;
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  :focus {
+    outline: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid #baf0bc;
+    outline-offset: 3px;
+  }
+}
+
+#root {
+  min-height: 100vh;
 }
 
 .font-satoshi,
@@ -30,39 +89,10 @@
   font-family: var(--font-serif);
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: #101010;
-  color: #f4f4f4;
-  font-family: var(--font-sans);
-  font-size: 1.0625rem;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-}
-
-#root {
-  min-height: 100vh;
-}
-
-a {
-  color: inherit;
-}
-
-img {
-  max-width: 100%;
-}
-
-:focus {
-  outline: none;
-}
-
-:focus-visible {
-  outline: 2px solid #f4f4f4;
-  outline-offset: 3px;
+.hero-display {
+  font-family: "Clash Display", var(--font-sans);
+  font-weight: 600;
+  letter-spacing: -0.03em;
 }
 
 .skip-link {
@@ -99,6 +129,46 @@ img {
   border-radius: 999px;
 }
 
+/* ---------- Hero ---------- */
+
+.hero-legible {
+  text-shadow: 0 1px 18px rgba(0, 0, 0, 0.65);
+}
+
+/* faint scanlines over the video */
+.hero-scan {
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.02) 0 1px,
+    transparent 1px 3px
+  );
+}
+
+/* "Currently" ticker: the active dot fills, then onAnimationEnd advances */
+@keyframes hero-progress {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+.hero-progress {
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: hero-progress 4.5s linear forwards;
+}
+
+.hero-currently:hover .hero-progress,
+.hero-currently:focus-within .hero-progress {
+  animation-play-state: paused;
+}
+
+@keyframes hero-pulse {
+  50% { opacity: 0.3; }
+}
+
+.hero-pulse {
+  animation: hero-pulse 1.6s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -110,5 +180,10 @@ img {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .hero-progress,
+  .hero-pulse {
+    animation: none;
   }
 }
