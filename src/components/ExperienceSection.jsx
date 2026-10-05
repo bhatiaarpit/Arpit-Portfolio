@@ -214,7 +214,8 @@ const Thumb = ({ item, overflow, onOpen }) => {
       )}
 
       {overflow > 0 ? (
-        <span className="absolute inset-0 flex items-center justify-center bg-black/65 text-sm font-semibold text-[#E4F1E5]">
+        // "+N" only on desktop; on mobile every image is reachable by scrolling
+        <span className="absolute inset-0 hidden items-center justify-center bg-black/65 text-sm font-semibold text-[#E4F1E5] sm:flex">
           +{overflow}
         </span>
       ) : (
@@ -226,18 +227,27 @@ const Thumb = ({ item, overflow, onOpen }) => {
   );
 };
 
+/*
+  Mobile: one swipeable row with every image (snaps into place).
+  sm and up: wrapped thumbnails, first VISIBLE shown, "+N" on the last one.
+*/
 const MediaStrip = ({ media, label, reduce }) => {
   const [openIndex, setOpenIndex] = useState(null);
   const total = media.length;
-  const shown = media.slice(0, VISIBLE);
   const single = total === 1 && media[0].caption;
 
   return (
     <div className="mt-7">
       {label && <p className="text-[11px] uppercase tracking-[0.25em] text-[#78B79B]">{label}</p>}
-      <ul className="mt-3 flex flex-wrap items-center gap-2.5">
-        {shown.map((item, i) => (
-          <li key={item.src} className={single ? "flex items-center gap-3" : undefined}>
+
+      <ul className="hide-scrollbar mt-3 flex snap-x snap-mandatory items-center gap-2.5 overflow-x-auto pb-2 sm:snap-none sm:flex-wrap sm:overflow-visible sm:pb-0">
+        {media.map((item, i) => (
+          <li
+            key={item.src}
+            className={`shrink-0 snap-start ${i >= VISIBLE ? "sm:hidden" : ""} ${
+              single ? "flex items-center gap-3" : ""
+            }`}
+          >
             <Thumb
               item={item}
               overflow={i === VISIBLE - 1 && total > VISIBLE ? total - VISIBLE : 0}
@@ -337,6 +347,12 @@ const Entry = ({ item, info, index, total, reduce }) => {
 
         <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
           <span className="text-base font-semibold text-[#BAF0BC] sm:text-lg">{item.company}</span>
+          {item.client && (
+            <>
+              <span className="text-[#E4F1E5]/55">|</span>
+              <span className="text-sm font-medium text-[#E4F1E5]/80">{item.client}</span>
+            </>
+          )}
           {kind && (
             <span className="border border-[#9C8760]/40 px-2 py-0.5 text-[11px] uppercase tracking-[0.18em] text-[#9C8760]">
               {kind.chip}
@@ -399,32 +415,12 @@ const ExperienceSection = ({ experiences = [] }) => {
     [experiences]
   );
 
-  const summary = useMemo(() => {
-    const starts = items.map(({ info }) => info.start?.getFullYear()).filter(Boolean);
-    const shipped = items.reduce((sum, { item }) => sum + (item.kind ? item.media?.length || 0 : 0), 0);
-    return [
-      { value: items.length, label: "Roles" },
-      { value: new Set(items.map(({ item }) => item.company)).size, label: "Companies" },
-      ...(shipped ? [{ value: shipped, label: "Shipped" }] : []),
-      { value: starts.length ? Math.min(...starts) : "-", label: "Since" },
-    ];
-  }, [items]);
-
   // The spine fills as you scroll down the list
   const { scrollYProgress } = useScroll({ target: listRef, offset: ["start 60%", "end 60%"] });
   const fill = useSpring(scrollYProgress, { stiffness: 120, damping: 30, restDelta: 0.001 });
 
   return (
     <div>
-      <dl className="mt-10 flex flex-wrap gap-x-10 gap-y-6 border-y border-[#9C8760]/30 py-6 sm:gap-x-16">
-        {summary.map((stat) => (
-          <div key={stat.label}>
-            <dd className="hero-display text-4xl text-[#E4F1E5] sm:text-5xl">{stat.value}</dd>
-            <dt className="mt-1 text-[11px] uppercase tracking-[0.25em] text-[#78B79B]">{stat.label}</dt>
-          </div>
-        ))}
-      </dl>
-
       <div ref={listRef} className="relative mt-12 md:mt-16">
         <div aria-hidden="true" className="absolute bottom-2 left-[13px] top-2 w-px bg-[#3F5A4F]/50">
           <motion.div

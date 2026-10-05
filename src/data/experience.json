@@ -3,17 +3,21 @@
   "experiences": [
     {
       "id": "recurpay-frontend-engineer",
-      "role": "Frontend Engineer",
-      "company": "RecurPay",
+      "role": "Software Engineer",
+      "company": "Recurpay Subscriptions",
+      "client": "A Marmeto Product",
       "type": "Full-time",
-      "kind": "product",
-      "start": "2026-09",
-      "end": null,
-      "summary": "Working on the product itself, building the interfaces people use every day.",
+      "start": "2026-01",
+      "end": "2026-10",
+      "summary": "Built storefront and dashboard experiences for Recurpay Subscriptions, a Marmeto product powering recurring commerce for 7,000+ merchants.",
       "highlights": [
-        "Own frontend features end to end, from design handoff to production",
-        "Turn product requirements into fast, accessible interfaces",
-        "Ship in small, safe releases alongside design and backend"
+        "Develop and maintain frontend features for the Recurpay Shopify subscription platform.",
+        "Build merchant dashboard and storefront experiences using React, JavaScript, TypeScript, Laravel Blade, and Shopify Liquid.",
+        "Resolve production issues to improve platform stability and reliability.",
+        "Optimize UI performance across merchant workflows and key user journeys.",
+        "Collaborate with product, design, backend, and QA teams to ship scalable features.",
+        "Create reusable frontend components and keep the codebase clean and maintainable.",
+        "Support merchants with UI, integration, and subscription-related frontend fixes."
       ],
       "media": [
         {
@@ -36,10 +40,20 @@
         }
       ],
       "skills": [
-        "React",
+        "React.js",
+        "JavaScript",
         "TypeScript",
-        "Next.js",
-        "Tailwind CSS"
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "Shopify Liquid",
+        "Shopify Polaris",
+        "Shopify UI Extensions",
+        "Laravel Blade",
+        "PHP",
+        "jQuery",
+        "Node.js",
+        "Custom Integrations"
       ]
     },
     {
@@ -49,7 +63,7 @@
       "type": "Full-time",
       "kind": "client",
       "start": "2024-10",
-      "end": "2026-08",
+      "end": "2025-12",
       "summary": "Built production-scale Shopify applications and custom storefronts for enterprise and high-growth brands.",
       "highlights": [
         "Built scalable ecommerce solutions with Shopify Liquid, React and Remix",
@@ -58,50 +72,83 @@
       ],
       "media": [
         {
-          "title": "Oros",
-          "src": "/Experience/marmeto-oros.png",
-          "caption": "What you built for this client.",
-          "link": null
-        },
-        {
-          "title": "Spaces",
-          "src": "/Experience/marmeto-spaces.png",
-          "caption": "What you built for this client.",
-          "link": null
-        },
-        {
-          "title": "Client 03",
-          "src": "/Experience/marmeto-3.png",
-          "caption": "What you built for this client.",
-          "link": null
-        },
-        {
-          "title": "Client 04",
-          "src": "/Experience/marmeto-4.png",
-          "caption": "What you built for this client.",
-          "link": null
+          "title": "Qwikcilver",
+          "src": "/experience/Qwikcilver by Pine Labs Logo.png",
+          "caption": "Commerce and checkout-focused UX work.",
+          "link": "https://www.qwickcilver.com/"
         },
         {
           "title": "DHL",
-          "src": "/Experience/marmeto-dhl.png",
-          "caption": "What you built for this client.",
-          "link": null
+          "src": "/experience/DHL Logo on Bright Yellow.png",
+          "caption": "Fast-moving commerce work for a logistics brand.",
+          "link": "https://www.dhl.com/in-en/home.html"
         },
         {
-          "title": "Vahro",
-          "src": "/Experience/marmeto-vahro.png",
-          "caption": "What you built for this client.",
-          "link": null
+          "title": "Birkenstock",
+          "src": "/experience/BIRKENSTOCK Blue Wordmark Logo.png",
+          "caption": "E-commerce branding and storefront design work.",
+          "link": "https://www.birkenstock.com/in/"
+        },
+        {
+          "title": "Borosil",
+          "src": "/experience/BOROSIL Blue Wordmark Logo.png",
+          "caption": "Storefront and product storytelling for a lifestyle brand.",
+          "link": "https://www.borosil.com/"
+        },
+        {
+          "title": "Reid & Taylor",
+          "src": "/experience/Reid & Taylor Script Logo.png",
+          "caption": "Luxury ecommerce styling and brand experience work.",
+          "link": "https://www.reidandtaylor.com/"
+        },
+        {
+          "title": "Super Bottoms",
+          "src": "/experience/Super Bottoms Bunny Logo.png",
+          "caption": "Consumer brand storefront work for a growing product line.",
+          "link": "https://www.superbottoms.com/"
+        },
+        {
+          "title": "American Tourister",
+          "src": "/experience/American Tourister Since 1933 Logo.png",
+          "caption": "Brand work built for a global retail client.",
+          "link": "https://www.americantourister.com/"
+        },
+        {
+          "title": "SPACES",
+          "src": "/experience/Colorful SPACES Tile Logo.png",
+          "caption": "Client storefront work with a vibrant visual identity.",
+          "link": "https://www.spacesstores.com/"
+        },
+        {
+          "title": "KANKATALA",
+          "src": "/experience/KANKATALA Maroon Heritage Wordmark.png",
+          "caption": "Heritage-inspired ecommerce design and storytelling.",
+          "link": "https://www.kankatala.com/"
+        },
+        {
+          "title": "Measure & Made",
+          "src": "/experience/Minimalist Measure & Made Logo.png",
+          "caption": "Clean, modern storefront work for a premium brand.",
+          "link": "https://www.measureandmade.com/"
+        },
+        {
+          "title": "Orange Compass",
+          "src": "/experience/Minimalist Orange Compass Logo.png",
+          "caption": "Product-first design work for a modern retail experience.",
+          "link": "https://orangecompass.in/"
         }
       ],
       "skills": [
         "React.js",
         "JavaScript",
+        "TypeScript",
         "HTML",
         "CSS",
-        "Remix",
+        "Tailwind CSS",
         "Shopify Liquid",
-        "Tailwind CSS"
+        "Shopify Polaris",
+        "Shopify UI Extensions",
+        "Custom Integrations"
       ]
     },
     {
@@ -113,14 +160,6 @@
       "start": "2024-08",
       "end": "2024-10",
       "summary": "Completed a 2-month traineeship, gaining hands-on experience with the Shopify tech stack and ecommerce solutions.",
-      "media": [
-        {
-          "title": "Traineeship",
-          "src": "/Experience/trainee-desk.jpg",
-          "caption": "My desk during the traineeship",
-          "link": null
-        }
-      ],
       "skills": [
         "Semantic HTML",
         "Tailwind CSS"

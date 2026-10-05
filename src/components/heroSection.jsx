@@ -456,51 +456,51 @@ const HeroSection = ({ onContactClick }) => {
           </motion.p>
 
           <motion.div
-              {...fadeUp(1)}
-              className="mt-8 flex w-full items-center justify-center gap-3 sm:flex-row md:mt-9"
+            {...fadeUp(1)}
+            className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:flex-row md:mt-9"
+          >
+            {/* Secondary CTA first on mobile */}
+            <ContactTrigger
+              onContactClick={onContactClick}
+              aria-label="Open for collabs, get in touch"
+              className="group flex h-[56px] w-full max-w-[220px] items-center rounded-full border border-[#3F5A4F] bg-black/45 px-2 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#78B79B] sm:max-w-[220px]"
             >
-              {/* Primary CTA */}
-              <a
-                href="#my-work"
-                onClick={scrollToWork}
-                className="group flex h-[56px] w-[220px] items-center justify-center gap-3 rounded-full bg-gradient-to-b from-[#BAF0BC] to-[#78B79B] px-6 text-sm font-semibold text-[#1B2016] ring-1 ring-[#E4F1E5]/30 transition-all duration-300 hover:-translate-y-0.5 hover:brightness-110"
-              >
-                <span>See my work</span>
+              <img
+                src="/ab2.png"
+                alt=""
+                className="h-10 w-10 shrink-0 rounded-full border border-[#3F5A4F] bg-graphite object-contain p-1.5 grayscale"
+              />
 
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#1B2016]/10 transition-transform duration-300 group-hover:translate-y-0.5">
-                  <ArrowDown
-                    size={16}
-                    strokeWidth={2.2}
-                    aria-hidden="true"
-                  />
-                </span>
-              </a>
+              <span className="flex-1 text-center text-sm font-semibold text-[#E4F1E5]">
+                Open for collabs
+              </span>
 
-              {/* Secondary CTA */}
-              <ContactTrigger
-                onContactClick={onContactClick}
-                aria-label="Open for collabs, get in touch"
-                className="group flex h-[56px] w-[220px] items-center rounded-full border border-[#3F5A4F] bg-black/45 px-2 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#78B79B]"
-              >
-                <img
-                  src="/ab2.png"
-                  alt=""
-                  className="h-10 w-10 shrink-0 rounded-full border border-[#3F5A4F] bg-graphite object-contain p-1.5 grayscale"
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#BAF0BC] text-[#1B2016] transition-transform duration-300 group-hover:-rotate-45">
+                <ArrowRight
+                  size={17}
+                  strokeWidth={2}
+                  aria-hidden="true"
                 />
+              </span>
+            </ContactTrigger>
 
-                <span className="flex-1 text-center text-sm font-semibold text-[#E4F1E5]">
-                  Open for collabs
-                </span>
+            {/* Primary CTA */}
+            <a
+              href="#my-work"
+              onClick={scrollToWork}
+              className="group flex h-[56px] w-full max-w-[220px] items-center justify-center gap-3 rounded-full bg-gradient-to-b from-[#BAF0BC] to-[#78B79B] px-6 text-sm font-semibold text-[#1B2016] ring-1 ring-[#E4F1E5]/30 transition-all duration-300 hover:-translate-y-0.5 hover:brightness-110 sm:max-w-[220px]"
+            >
+              <span>See my work</span>
 
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#BAF0BC] text-[#1B2016] transition-transform duration-300 group-hover:-rotate-45">
-                  <ArrowRight
-                    size={17}
-                    strokeWidth={2}
-                    aria-hidden="true"
-                  />
-                </span>
-              </ContactTrigger>
-            </motion.div>
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#1B2016]/10 transition-transform duration-300 group-hover:translate-y-0.5">
+                <ArrowDown
+                  size={16}
+                  strokeWidth={2.2}
+                  aria-hidden="true"
+                />
+              </span>
+            </a>
+          </motion.div>
 
           <motion.div
             {...fadeUp(1.1)}
