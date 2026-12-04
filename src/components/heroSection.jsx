@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   AnimatePresence,
@@ -32,7 +33,7 @@ const C = {
 const CURRENTLY = [
   {
     icon: BriefcaseBusiness,
-    title: "Working at RecurPay",
+    title: "Working at EbizON Digital",
   },
   {
     icon: Radio,
@@ -75,6 +76,12 @@ const ContactTrigger = ({
     </a>
   );
 
+ContactTrigger.propTypes = {
+  onContactClick: PropTypes.func,
+  className: PropTypes.string,
+  children: PropTypes.node.isRequired,
+};
+
 const LocalTime = () => {
   const [now, setNow] = useState(() => new Date());
 
@@ -98,11 +105,6 @@ const HeroSection = ({ onContactClick }) => {
   const videoRef = useRef(null);
 
   const [active, setActive] = useState(0);
-
-  const next = useCallback(
-    () => setActive((value) => (value + 1) % CURRENTLY.length),
-    []
-  );
 
   const lightX = useMotionValue(0);
   const lightY = useMotionValue(0);
@@ -283,7 +285,7 @@ const HeroSection = ({ onContactClick }) => {
             </p>
 
             <p className="text-sm font-semibold leading-tight text-[#E4F1E5] sm:text-base">
-              Bengaluru, India
+              Delhi, India
             </p>
 
             <p className="mt-1 text-xs tabular-nums text-[#E4F1E5]/55 sm:text-sm">
@@ -370,12 +372,12 @@ const HeroSection = ({ onContactClick }) => {
             {...fadeUp(0.1)}
             className="hero-legible mb-5 font-mono text-[10px] font-medium uppercase tracking-[0.3em] text-[#78B79B] sm:text-[11px] md:mb-7 md:text-xs"
           >
-            Welcome to my portfolio
+            Welcome to Arpit's portfolio
           </motion.p>
 
           <h1
             aria-label="Arpit Bhatia"
-            className="hero-display text-[clamp(3.7rem,19vw,6.5rem)] leading-[0.9] text-[#E4F1E5] sm:text-[clamp(4.5rem,13vw,8rem)] md:text-[clamp(4rem,min(9.5vw,16vh),11rem)] md:text-[9rem]"
+            className="hero-display text-[clamp(3.7rem,19vw,6.5rem)] leading-[0.9] text-[#E4F1E5] sm:text-[clamp(4.5rem,13vw,8rem)] md:text-[clamp(4rem,min(9.5vw,16vh),11rem)]"
           >
             <motion.span
               initial="hidden"
@@ -431,7 +433,7 @@ const HeroSection = ({ onContactClick }) => {
               <span>Based in</span>
 
               <span className="font-semibold text-[#E4F1E5]/90">
-                Bengaluru, India
+                Delhi, India
               </span>
             </div>
 
@@ -444,8 +446,8 @@ const HeroSection = ({ onContactClick }) => {
             {...fadeUp(0.8)}
             className="hero-legible mt-5 max-w-[34rem] text-sm leading-relaxed text-[#E4F1E5]/80 sm:text-base md:mt-6 md:text-lg"
           >
-            Building modern web experiences across UI, frontend and
-            full-stack systems.
+            Building AI-powered agentic systems and intelligent workflows
+            across modern web and AI-tool integrations.
           </motion.p>
 
           <motion.p
@@ -558,6 +560,10 @@ const HeroSection = ({ onContactClick }) => {
       </div>
     </section>
   );
+};
+
+HeroSection.propTypes = {
+  onContactClick: PropTypes.func,
 };
 
 export default HeroSection;

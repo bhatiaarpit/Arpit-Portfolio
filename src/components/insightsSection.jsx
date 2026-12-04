@@ -1,29 +1,35 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
+import vibeCodingImage from "../assets/Vibe-coding.webp";
+import mcpExternalToolImage from "../assets/MCP external tool.webp";
+import devfest2026Image from "../assets/devfest 2026.jpg";
 
 /* ---------- Content (edit freely) ---------- */
 
 const insights = [
   {
-    title: "How I Built a GraphQL-Powered Expense Tracker",
-    description: "Building Graphell: GraphQL, data, and a practical spending dashboard.",
-    tags: ["GraphQL", "AI"],
-    link: "#",
-    date: "June 2025",
+    title: "Vibe Coding Is Easy. Understanding the System Is the Real Skill!",
+    description: "Why AI can increase the speed of writing code, but understanding the architecture, flows, and impact of changes is what increases the speed of building.",
+    tags: ["AI", "Vibe Coding", "Software Engineering"],
+    link: "https://medium.com/@focuscrafter/vibe-coding-is-easy-understanding-the-system-is-the-real-skill-eff393d3f1d4",
+    date: "September 2026",
+    image: vibeCodingImage,
   },
   {
-    title: "Scaling Dropshipping with Shopify & Liquid",
-    description: "Notes from a performant Shopify storefront workflow.",
-    tags: ["Shopify"],
-    link: "#",
-    date: "May 2025",
+    title: "How Does MCP Actually Let an AI Model Use External Tools?",
+    description: "A practical e-commerce walkthrough of how AI agents use MCP to discover tools, call external systems, receive results, and complete user actions.",
+    tags: ["MCP", "AI Agents", "Tool Integration"],
+    link: "https://medium.com/@focuscrafter/how-does-mcp-actually-let-an-ai-model-use-external-tools-b31923cfe29d",
+    date: "September 2026",
+    image: mcpExternalToolImage,
   },
   {
-    title: "Designing Hyperlocal Ride Experiences",
-    description: "UX and location APIs for RideNow in tier-2 cities.",
-    tags: ["UX"],
-    link: "#",
-    date: "April 2025",
+    title: "DevFest Lucknow 2026: Where Builders Meet",
+    description: "A community reflection on DevFest Lucknow 2026, builder collaborations, GDG Lucknow, and the projects showcased at the Agentic Premier League.",
+    tags: ["Community", "GDG Lucknow", "AI"],
+    link: "https://www.linkedin.com/posts/bhatiaarpit_devfestlucknow2026-gdglucknow-wherebuildersmeet-ugcPost-7533617300512538625-07Bj",
+    date: "2026",
+    image: devfest2026Image,
   },
 ];
 
@@ -53,6 +59,17 @@ const PostRow = ({ post, index, reduce }) => {
       )}
 
       <p className="relative text-sm text-[#78B79B]">{post.date}</p>
+
+      {post.image && (
+        <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-[#3F5A4F]/70 bg-[#1B2016] md:aspect-[16/11]">
+          <img
+            src={post.image}
+            alt=""
+            loading="lazy"
+            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          />
+        </div>
+      )}
 
       <div className="relative min-w-0">
         <h3
@@ -101,7 +118,7 @@ const PostRow = ({ post, index, reduce }) => {
   );
 
   const rowClass =
-    "group relative grid gap-3 overflow-hidden px-1 py-8 md:grid-cols-[150px_minmax(0,1fr)_auto] md:items-start md:gap-10 md:py-10";
+    "group relative grid gap-4 overflow-hidden px-1 py-8 md:grid-cols-[150px_220px_minmax(0,1fr)_auto] md:items-start md:gap-6 md:py-10";
 
   return (
     <motion.li

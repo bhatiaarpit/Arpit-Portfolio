@@ -118,7 +118,7 @@ const Footer = ({ onContactClick }) => {
           <div className="col-span-2 max-w-sm md:col-span-1">
             <p className="hero-display text-2xl text-[#E4F1E5]">Arpit Bhatia</p>
             <p className="mt-3 text-sm leading-relaxed text-[#E4F1E5]/60">
-              Frontend engineer and designer in Bengaluru. Open to thoughtful product work.
+              Software engineer and designer in Delhi. Open to thoughtful product work.
             </p>
           </div>
 
@@ -168,7 +168,7 @@ const Footer = ({ onContactClick }) => {
       <div className="relative border-t border-[#9C8760]/25 bg-graphite">
         <div className="flex items-center justify-between gap-4 px-5 py-5 text-xs text-[#E4F1E5]/45 sm:px-8 md:px-10">
           <p>&copy; {year} Arpit Bhatia</p>
-          <p>Bengaluru, India</p>
+          <p>Delhi, India</p>
         </div>
       </div>
 

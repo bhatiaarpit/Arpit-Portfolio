@@ -391,7 +391,7 @@ const Sidebar = () => {
                     })}
                 </div>
                 <div className="mt-7 flex items-center justify-between text-[10px] uppercase tracking-[0.25em] text-[#E4F1E5]/40">
-                  <span>Bengaluru, India</span>
+                  <span>Delhi, India</span>
                   <span>Build / Learn / Share</span>
                 </div>
               </motion.div>

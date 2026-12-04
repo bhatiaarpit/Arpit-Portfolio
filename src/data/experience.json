@@ -2,6 +2,28 @@
   "$schema": "./experience.schema.json",
   "experiences": [
     {
+      "id": "ebizon-software-engineer",
+      "role": "Software Engineer",
+      "company": "EbizON Digital",
+      "type": "Full-time",
+      "location": "Delhi, India",
+      "start": "2026-11",
+      "end": null,
+      "summary": "Building AI-powered agentic systems, developing intelligent workflows, and building and integrating MCP servers to enable seamless AI-tool interactions and automation.",
+      "highlights": [
+        "Building AI-powered agentic systems for practical automation and intelligent workflows.",
+        "Developing integrations between AI models and external tools.",
+        "Building and integrating MCP servers to enable seamless AI-tool interactions."
+      ],
+      "skills": [
+        "AI Agents",
+        "Agentic Workflows",
+        "MCP Servers",
+        "AI Integrations",
+        "Automation"
+      ]
+    },
+    {
       "id": "recurpay-frontend-engineer",
       "role": "Software Engineer",
       "company": "Recurpay Subscriptions",
@@ -9,34 +31,34 @@
       "type": "Full-time",
       "start": "2026-01",
       "end": "2026-10",
-      "summary": "Built storefront and dashboard experiences for Recurpay Subscriptions, a Marmeto product powering recurring commerce for 7,000+ merchants.",
+      "summary": "Built and optimized frontend experiences for Recurpay, a fintech SaaS platform powering subscription and recurring payment infrastructure for 5,000+ D2C brands.",
       "highlights": [
-        "Develop and maintain frontend features for the Recurpay Shopify subscription platform.",
-        "Build merchant dashboard and storefront experiences using React, JavaScript, TypeScript, Laravel Blade, and Shopify Liquid.",
-        "Resolve production issues to improve platform stability and reliability.",
-        "Optimize UI performance across merchant workflows and key user journeys.",
-        "Collaborate with product, design, backend, and QA teams to ship scalable features.",
-        "Create reusable frontend components and keep the codebase clean and maintainable.",
-        "Support merchants with UI, integration, and subscription-related frontend fixes."
+        "Built the customer subscription portal, enabling customers to manage subscriptions, swap products, create orders, add payment methods, and configure delivery frequencies across ~1M+ subscription orders.",
+        "Revamped the Analytics module across 6 key areas using ECharts and custom UI components, creating intuitive data visualizations for clearer and more actionable merchant insights.",
+        "Redesigned the core Subscription Plans module, simplifying plan creation and reducing setup friction across 3,000+ stores.",
+        "Optimized the React/TypeScript frontend by reducing unnecessary re-renders, improving page load and render performance by ~20–30%.",
+        "Built and contributed 10+ reusable frontend components to Marmeto's core frontend library, improving consistency and maintainability across products.",
+        "Resolved merchant-specific issues across widget integrations, checkout flows, Shopify extensions, and platform integrations, improving product reliability and merchant experience.",
+        "Collaborated closely with Product and Backend teams to build high-performance frontend experiences for complex subscription workflows."
       ],
       "media": [
         {
-          "title": "Feature 01",
-          "src": "/Experience/recurpay-1.png",
-          "caption": "What this feature does.",
-          "link": null
+          "title": "Subscription Portal",
+          "src": "/experience/recurpay logo.png",
+          "caption": "Customer subscription portal for managing subscriptions, products, payments, orders, and delivery frequencies.",
+          "link": "https://apps.shopify.com/recurpay-subscriptions"
         },
         {
-          "title": "Feature 02",
-          "src": "/Experience/recurpay-2.png",
-          "caption": "What this feature does.",
-          "link": null
+          "title": "Analytics",
+          "src": "/experience/Recurpay analytics.png",
+          "caption": "Analytics experience rebuilt across 6 key areas with ECharts and custom data visualization components.",
+          "link": "https://apps.shopify.com/recurpay-subscriptions"
         },
         {
-          "title": "Feature 03",
-          "src": "/Experience/recurpay-3.png",
-          "caption": "What this feature does.",
-          "link": null
+          "title": "Customer portal",
+          "src": "/experience/Recurpay customer portal.png",
+          "caption": "Recurpay brand and subscription platform identity used across product experiences.",
+          "link": "https://apps.shopify.com/recurpay-subscriptions"
         }
       ],
       "skills": [
@@ -45,15 +67,12 @@
         "TypeScript",
         "HTML",
         "CSS",
-        "Tailwind CSS",
         "Shopify Liquid",
         "Shopify Polaris",
         "Shopify UI Extensions",
         "Laravel Blade",
         "PHP",
-        "jQuery",
-        "Node.js",
-        "Custom Integrations"
+        "ECharts"
       ]
     },
     {
@@ -64,47 +83,51 @@
       "kind": "client",
       "start": "2024-10",
       "end": "2025-12",
-      "summary": "Built production-scale Shopify applications and custom storefronts for enterprise and high-growth brands.",
+      "summary": "Built Shopify applications and custom storefront experiences for enterprise and high-growth brands, focusing on responsive interfaces, integrations, and frontend performance.",
       "highlights": [
-        "Built scalable ecommerce solutions with Shopify Liquid, React and Remix",
-        "Turned client designs into fast, responsive interfaces with Tailwind CSS",
-        "Worked directly from client requirements to launch"
+        "Developed 6+ core features for the Qwikcilver Gift Card Shopify App by Pine Labs, including Merchant Dashboard, Checkout UI Extensions, Customer Account Extensions, and discount logic using React, Tailwind CSS, REST APIs, Shopify Liquid, and Remix.",
+        "Integrated 4+ key gift card workflows including issuance, activation, balance check, and redemption for physical and digital gift cards using Qwikcilver APIs.",
+        "Revamped wallet-based gift card balance management to support secure credit, debit, and redemption flows across the Shopify ecosystem.",
+        "Enabled gift card operations across 60+ enterprise brands and contributed to improving transaction reliability by ~30%.",
+        "Built and optimized 5+ custom Shopify storefronts with responsive UI, reusable components, and frontend performance enhancements, achieving 15–35% faster load times.",
+        "Developed and enhanced storefront experiences for brands including Vahro, Reid & Taylor, SPACES, Kankatala Sarees, Borosil, and Body Balance.",
+        "Worked directly from client requirements to develop, customize, and launch Shopify storefront experiences."
       ],
-      "media": [
+            "media": [
         {
           "title": "Qwikcilver",
           "src": "/experience/Qwikcilver by Pine Labs Logo.png",
-          "caption": "Commerce and checkout-focused UX work.",
-          "link": "https://www.qwickcilver.com/"
+          "caption": "Developed a Shopify app for a global gift card platform, enabling merchants to manage gift card sales and redemptions.",
+          "link": "https://apps.shopify.com/live-qc-app"
         },
         {
           "title": "DHL",
           "src": "/experience/DHL Logo on Bright Yellow.png",
-          "caption": "Fast-moving commerce work for a logistics brand.",
-          "link": "https://www.dhl.com/in-en/home.html"
+          "caption": "Developed a Shopify app for a logistics brand, improving their checkout experience and order management.",
+          "link": "https://apps.shopify.com/dhl-india"
         },
         {
           "title": "Birkenstock",
           "src": "/experience/BIRKENSTOCK Blue Wordmark Logo.png",
-          "caption": "E-commerce branding and storefront design work.",
+          "caption": "Built custom solution for checkout and product pages for a global footwear brand, enhancing the online shopping experience.",
           "link": "https://www.birkenstock.com/in/"
         },
         {
           "title": "Borosil",
           "src": "/experience/BOROSIL Blue Wordmark Logo.png",
-          "caption": "Storefront and product storytelling for a lifestyle brand.",
+          "caption": "Revamped the storefront and built custom integrations for Shopify apps in the store.",
           "link": "https://www.borosil.com/"
         },
         {
           "title": "Reid & Taylor",
           "src": "/experience/Reid & Taylor Script Logo.png",
-          "caption": "Luxury ecommerce styling and brand experience work.",
-          "link": "https://www.reidandtaylor.com/"
+          "caption": "Revamped to new theme and optimized the storefront loading and performance for a premium menswear brand.",
+          "link": "https://www.reidandtaylor.in/"
         },
         {
           "title": "Super Bottoms",
           "src": "/experience/Super Bottoms Bunny Logo.png",
-          "caption": "Consumer brand storefront work for a growing product line.",
+          "caption": "Worked on the social platform of the super bottoms for the mobile based web application.",
           "link": "https://www.superbottoms.com/"
         },
         {
@@ -116,26 +139,26 @@
         {
           "title": "SPACES",
           "src": "/experience/Colorful SPACES Tile Logo.png",
-          "caption": "Client storefront work with a vibrant visual identity.",
-          "link": "https://www.spacesstores.com/"
+          "caption": "Client storefront and built custom section as the rentainer project.",
+          "link": "https://www.spaces.in/"
         },
         {
           "title": "KANKATALA",
           "src": "/experience/KANKATALA Maroon Heritage Wordmark.png",
-          "caption": "Heritage-inspired ecommerce design and storytelling.",
+          "caption": "Revamped multiple pages and built custom sections for a premium brand.",
           "link": "https://www.kankatala.com/"
         },
         {
           "title": "Measure & Made",
           "src": "/experience/Minimalist Measure & Made Logo.png",
-          "caption": "Clean, modern storefront work for a premium brand.",
+          "caption": "Built the custom logic for the inseam and the quiz logic for a personalized shopping experience.",
           "link": "https://www.measureandmade.com/"
         },
         {
-          "title": "Orange Compass",
+          "title": "Nasher Miles",
           "src": "/experience/Minimalist Orange Compass Logo.png",
-          "caption": "Product-first design work for a modern retail experience.",
-          "link": "https://orangecompass.in/"
+          "caption": "Built custom sections in the website for the sales and retainer tasks.",
+          "link": "https://nashermiles.com/"
         }
       ],
       "skills": [
@@ -148,6 +171,8 @@
         "Shopify Liquid",
         "Shopify Polaris",
         "Shopify UI Extensions",
+        "Remix",
+        "REST APIs",
         "Custom Integrations"
       ]
     },
@@ -159,20 +184,16 @@
       "kind": null,
       "start": "2024-08",
       "end": "2024-10",
-      "summary": "Completed a 2-month traineeship, gaining hands-on experience with the Shopify tech stack and ecommerce solutions.",
-      "skills": [
-        "Semantic HTML",
-        "Tailwind CSS"
-      ]
+      "summary": "Completed a 2-month traineeship, gaining hands-on experience with Shopify development, frontend technologies, and ecommerce solutions."
     },
     {
       "id": "nexenova-graphic-design-intern",
       "role": "Graphic Design Intern",
-      "company": "NeXenova Infotech",
+      "company": "Nexenova Infotech",
       "type": "Internship",
       "start": "2024-03",
       "end": "2024-05",
-      "summary": "Worked remotely as a Graphic Design Intern, creating visual content and graphics for various projects."
+      "summary": "Worked remotely as a Graphic Design Intern, creating visual content and graphics for various digital projects."
     },
     {
       "id": "swoc-open-source-developer",
@@ -181,25 +202,25 @@
       "type": "Part-time",
       "start": "2024-01",
       "end": "2024-02",
-      "summary": "Contributed to Minglr and Virtuo Learn, enhancing networking and educational experiences through innovative software development."
+      "summary": "Contributed to Minglr and Virtuo Learn, improving networking and educational experiences through open-source software development."
     },
     {
       "id": "codeclause-web-intern",
-      "role": "Web Intern",
+      "role": "Full stack Intern",
       "company": "Code Clause",
       "type": "Internship",
       "start": "2023-12",
       "end": "2024-01",
-      "summary": "Worked remotely as a web development intern, contributing to various web projects and enhancing my skills in modern web technologies."
+      "summary": "Worked remotely as a web development intern, contributing to web projects and gaining practical experience with modern web technologies."
     },
     {
       "id": "nexenova-intern",
-      "role": "Intern",
-      "company": "NeXenova Infotech",
+      "role": "Web Development Intern",
+      "company": "Nexenova Infotech",
       "type": "Internship",
       "start": "2023-07",
       "end": "2023-08",
-      "summary": "Contributed to web projects using HTML, CSS, JavaScript, Node.js, Tailwind CSS and Material CSS, building technical and collaboration skills."
+      "summary": "Contributed to web projects using HTML, CSS, JavaScript, Node.js, Tailwind CSS, and Material CSS."
     }
   ]
 }

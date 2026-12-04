@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Github } from "lucide-react";
@@ -109,6 +110,16 @@ const ExploreRow = ({ card, index, reduce }) => {
       </a>
     </motion.li>
   );
+};
+
+ExploreRow.propTypes = {
+  card: PropTypes.shape({
+    title: PropTypes.string.isRequired,
+    description: PropTypes.string.isRequired,
+    link: PropTypes.string.isRequired,
+  }).isRequired,
+  index: PropTypes.number.isRequired,
+  reduce: PropTypes.bool,
 };
 
 /* ---------- More ---------- */

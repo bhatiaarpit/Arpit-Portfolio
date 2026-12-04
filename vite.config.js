@@ -8,6 +8,19 @@ export default defineConfig({
     darkMode: 'class',
     // other Tailwind CSS configurations...
   })],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          react: ['react', 'react-dom', 'react-router-dom'],
+          motion: ['framer-motion'],
+          ui: ['@heroicons/react', '@material-tailwind/react', 'lucide-react', 'react-icons'],
+          charts: ['react-github-calendar'],
+          three: ['three', 'globe.gl'],
+        },
+      },
+    },
+  },
   server: {
     proxy: {
       // Proxy API requests starting with /api to your ngrok URL

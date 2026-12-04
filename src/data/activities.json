@@ -21,13 +21,6 @@
     "href": "/my-work"
   },
   {
-    "type": "Project",
-    "title": "MoovieMate",
-    "description": "Movie discovery experience powered by the TMDB API.",
-    "date": "Project",
-    "href": "/my-work"
-  },
-  {
     "type": "Experience",
     "title": "Building at Marmeto",
     "description": "Shipping Shopify storefronts, apps, and product interfaces as SDE 1.",
@@ -43,10 +36,17 @@
   },
   {
     "type": "Blog",
-    "title": "GraphQL and AI for productivity",
-    "description": "Notes from building a data-driven expense tracking platform.",
-    "date": "Coming soon",
-    "href": "/insights"
+    "title": "Vibe Coding Is Easy",
+    "description": "Understanding the system is the real skill when building with AI.",
+    "date": "September 2026",
+    "href": "https://medium.com/@focuscrafter/vibe-coding-is-easy-understanding-the-system-is-the-real-skill-eff393d3f1d4"
+  },
+  {
+    "type": "Blog",
+    "title": "How MCP Lets AI Use External Tools",
+    "description": "A practical walkthrough of MCP, AI agents, and tool interactions.",
+    "date": "September 2026",
+    "href": "https://medium.com/@focuscrafter/how-does-mcp-actually-let-an-ai-model-use-external-tools-b31923cfe29d"
   },
   {
     "type": "Community",
@@ -54,27 +54,6 @@
     "description": "Creating useful spaces for developers to learn and connect.",
     "date": "Community",
     "href": "/insights"
-  },
-  {
-    "type": "Project",
-    "title": "Lallan",
-    "description": "Lucknow-focused chatbot with a fast, simple chat interface.",
-    "date": "Project",
-    "href": "/my-work"
-  },
-  {
-    "type": "Project",
-    "title": "On The Go",
-    "description": "Travel planning and itinerary management in the browser.",
-    "date": "Project",
-    "href": "/my-work"
-  },
-  {
-    "type": "Project",
-    "title": "Ray-Ban Website",
-    "description": "Interactive e-commerce landing page inspired by Ray-Ban.",
-    "date": "Project",
-    "href": "/my-work"
   },
   {
     "type": "Learning",

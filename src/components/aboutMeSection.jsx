@@ -19,7 +19,7 @@ const AboutMeSection = () => {
   }, []);
 
   const personalInfo = [
-    { label: "Location", value: "Bengaluru", icon: <FaGlobeAsia color="white" size={20} /> },
+    { label: "Location", value: "Delhi", icon: <FaGlobeAsia color="white" size={20} /> },
     { label: "Philosophy", value: "Learning by building", icon: <FaLightbulb color="white" size={20} /> },
     { label: "Current Role", value: "Frontend Developer", icon: <FaLaptopCode color="white" size={20} /> },
     { label: "Top Skills", value: "React • Next.js • TypeScript", icon: <FaCode color="white" size={20} /> }

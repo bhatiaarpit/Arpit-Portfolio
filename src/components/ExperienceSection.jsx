@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion, useInView, useReducedMotion, useScroll, useSpring } from "framer-motion";
@@ -184,6 +185,21 @@ const Lightbox = ({ items, index, onChange, onClose, reduce }) => {
   );
 };
 
+Lightbox.propTypes = {
+  items: PropTypes.arrayOf(
+    PropTypes.shape({
+      src: PropTypes.string.isRequired,
+      title: PropTypes.string,
+      caption: PropTypes.string,
+      link: PropTypes.string,
+    })
+  ).isRequired,
+  index: PropTypes.number.isRequired,
+  onChange: PropTypes.func.isRequired,
+  onClose: PropTypes.func.isRequired,
+  reduce: PropTypes.bool,
+};
+
 /* ---------- Small picture strip that opens the viewer ---------- */
 
 const VISIBLE = 6;
@@ -225,6 +241,15 @@ const Thumb = ({ item, overflow, onOpen }) => {
       )}
     </button>
   );
+};
+
+Thumb.propTypes = {
+  item: PropTypes.shape({
+    src: PropTypes.string,
+    title: PropTypes.string,
+  }).isRequired,
+  overflow: PropTypes.number,
+  onOpen: PropTypes.func.isRequired,
 };
 
 /*
@@ -273,6 +298,18 @@ const MediaStrip = ({ media, label, reduce }) => {
   );
 };
 
+MediaStrip.propTypes = {
+  media: PropTypes.arrayOf(
+    PropTypes.shape({
+      src: PropTypes.string,
+      title: PropTypes.string,
+      caption: PropTypes.string,
+    })
+  ).isRequired,
+  label: PropTypes.string,
+  reduce: PropTypes.bool,
+};
+
 /* ---------- Skills: every skill as a pill ---------- */
 
 const Skills = ({ skills }) => (
@@ -286,6 +323,10 @@ const Skills = ({ skills }) => (
     ))}
   </div>
 );
+
+Skills.propTypes = {
+  skills: PropTypes.arrayOf(PropTypes.string).isRequired,
+};
 
 /* ---------- One milestone ---------- */
 
@@ -363,6 +404,11 @@ const Entry = ({ item, info, index, total, reduce }) => {
               {item.type}
             </span>
           )}
+          {item.location && (
+            <span className="text-sm text-[#E4F1E5]/55">
+              {item.location}
+            </span>
+          )}
         </div>
 
         {item.summary && (
@@ -398,6 +444,34 @@ const Entry = ({ item, info, index, total, reduce }) => {
       {item.skills?.length > 0 && <Skills skills={item.skills} />}
     </li>
   );
+};
+
+Entry.propTypes = {
+  item: PropTypes.shape({
+    id: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
+    role: PropTypes.string,
+    company: PropTypes.string,
+    client: PropTypes.string,
+    kind: PropTypes.string,
+    type: PropTypes.string,
+    summary: PropTypes.string,
+    highlights: PropTypes.arrayOf(PropTypes.string),
+    media: PropTypes.arrayOf(
+      PropTypes.shape({
+        src: PropTypes.string,
+        title: PropTypes.string,
+        caption: PropTypes.string,
+      })
+    ),
+    skills: PropTypes.arrayOf(PropTypes.string),
+  }).isRequired,
+  info: PropTypes.shape({
+    current: PropTypes.bool,
+    label: PropTypes.string,
+  }).isRequired,
+  index: PropTypes.number.isRequired,
+  total: PropTypes.number.isRequired,
+  reduce: PropTypes.bool,
 };
 
 /* ---------- Timeline ---------- */
@@ -437,6 +511,19 @@ const ExperienceSection = ({ experiences = [] }) => {
       </div>
     </div>
   );
+};
+
+ExperienceSection.propTypes = {
+  experiences: PropTypes.arrayOf(
+    PropTypes.shape({
+      id: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
+      start: PropTypes.string,
+      end: PropTypes.string,
+      role: PropTypes.string,
+      company: PropTypes.string,
+      kind: PropTypes.string,
+    })
+  ),
 };
 
 export default ExperienceSection;

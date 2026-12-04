@@ -1,5 +1,28 @@
 [
   {
+    "title": "Zoho Inventory MCP Connector",
+    "description": "Built a read-only MCP connector for Zoho Inventory, enabling AI agents to access inventory, orders, and customer data securely.",
+    "tech": ["Next.js", "TypeScript", "Node.js", "Prisma ORM", "PostgreSQL", "AWS S3", "JWT", "REST API"],
+    "image": "/Projects/architecture.png",
+    "demo": "https://github.com/bhatiaarpit/zoho-inventory-agent-connector",
+    "code": "https://github.com/bhatiaarpit/zoho-inventory-agent-connector"
+  },
+  {
+    "title": "After World",
+    "description": "AFTER is a world-model-powered experience built with Reactor, creating real-time environments of Indian cities that users can explore, walk through, and experience as they might exist in the future.",
+    "tech": ["Next.js", "TypeScript", "Node.js", "REST API"],
+    "demo": "https://github.com/bhatiaarpit/AFTER-WORLD",
+    "code": "https://github.com/bhatiaarpit/AFTER-WORLD"
+  },
+  {
+    "title": "Ecommerce Dashboard",
+    "description": "Built a modern, responsive Ecommerce Dashboard with React, Vite, and Tailwind CSS, featuring dark/light modes and key frontend functionalities focused on user experience..",
+    "tech": ["Next.js", "TypeScript", "REST API"],
+    "image": "/Projects/11.png",
+    "demo": "https://github.com/bhatiaarpit/Ecommerce-Dashboard",
+    "code": "https://github.com/bhatiaarpit/Ecommerce-Dashboard"
+  },
+  {
     "title": "Graphell",
     "description": "A robust full-stack task tracking and team collaboration platform featuring real-time updates, secure authentication, and cloud deployment. Built with modern scalable technologies for performance and maintainability.",
     "tech": ["Next.js", "TypeScript", "Node.js", "Prisma ORM", "PostgreSQL", "AWS S3", "JWT", "REST API"],
@@ -22,77 +45,5 @@
     "image": "/Projects/10.png",
     "demo": "https://cloned-twitter.vercel.app/",
     "code": "https://github.com/bhatiaarpit/Twitter-Clone"
-  },
-  {
-    "title": "MoovieMate",
-    "description": "A movie discovery and browsing app powered by The Movie Database (TMDB) API, allowing users to search, view ratings, and get detailed information with a polished UI.",
-    "tech": ["React.js", "TMDB API", "Tailwind CSS", "Axios"],
-    "image": "/Projects/1.png",
-    "demo": "https://mooviemate.vercel.app/",
-    "code": "https://github.com/bhatiaarpit/MoovieMate"
-  },
-  {
-    "title": "Lallan - Lucknow Based Chatbot",
-    "description": "A localized chatbot tailored for Lucknow users, integrating advanced language models with a user-friendly interface. Designed for easy deployment and fast interactions.",
-    "tech": ["React.js", "Vite", "Tailwind CSS", "LLMs", "OpenAI API"],
-    "image": "/Projects/5.png",
-    "demo": "https://lallanrag.vercel.app/",
-    "code": "https://github.com/bhatiaarpit/"
-  },
-  {
-    "title": "On The Go",
-    "description": "A travel planning platform that helps users create and manage itineraries, discover destinations, and explore travel options — all in one place.",
-    "tech": ["React.js", "Tailwind CSS", "React Router"],
-    "image": "/Projects/2.png",
-    "demo": "https://onthegotravel.netlify.app/",
-    "code": "https://github.com/bhatiaarpit/Onthego"
-  },
-  {
-    "title": "Face - Signup/Login",
-    "description": "A minimalistic authentication UI with responsive design and smooth transitions, built to serve as a template for login and signup flows.",
-    "tech": ["HTML5", "CSS3", "Vanilla JavaScript", "Form Validation"],
-    "image": "/Projects/8.png",
-    "demo": "#",
-    "code": "https://github.com/bhatiaarpit/Face-Login-Signup"
-  },
-  {
-    "title": "Ray-Ban Website",
-    "description": "An eCommerce landing page inspired by Ray-Ban's branding, featuring interactive product displays and elegant UI components.",
-    "tech": ["HTML5", "CSS3", "JavaScript (DOM Manipulation)", "Responsive Design"],
-    "image": "/Projects/4.png",
-    "demo": "https://bhatiaarpit.github.io/Ray-ban-project/",
-    "code": "https://github.com/bhatiaarpit/Ray-ban-project"
-  },
-  {
-    "title": "NewspaperNow",
-    "description": "A retro-themed blog layout designed to mimic a newspaper, with clear typographic hierarchy and mobile responsiveness.",
-    "tech": ["HTML5", "CSS3", "JavaScript", "Flexbox/Grid"],
-    "image": "/Projects/6.png",
-    "demo": "https://bhatiaarpit.github.io/NewspaperNOW/",
-    "code": "https://github.com/bhatiaarpit/NewspaperNOW"
-  },
-  {
-    "title": "Web Chatty",
-    "description": "A browser-based real-time chat app enabling multiple users to interact via WebSockets. Emphasizes UI simplicity and user interaction.",
-    "tech": ["HTML5", "CSS3", "JavaScript", "WebSockets (planned)"],
-    "image": "/Projects/7.png",
-    "demo": "#",
-    "code": "https://github.com/bhatiaarpit/WebChatty"
-  },
-  {
-    "title": "Terminal Saga",
-    "description": "A developer-focused e-learning platform styled like a terminal interface, enhancing the coding experience for students and self-learners.",
-    "tech": ["HTML5", "CSS3", "JavaScript", "Custom Terminal UI"],
-    "image": "/Projects/9.png",
-    "demo": "https://bhatiaarpit.github.io/TerminalSAGA-E-Learning-Website/",
-    "code": "https://github.com/bhatiaarpit/TerminalSAGA-E-Learning-Website"
-  },
-  {
-    "title": "Vanify - Online Music Player",
-    "description": "An elegant front-end music player web application with playlist and audio controls, optimized for seamless music streaming UX.",
-    "tech": ["HTML5", "CSS3", "JavaScript", "Audio API"],
-    "image": "/Projects/3.png",
-    "demo": "https://bhatiaarpit.github.io/Vanify_Online_Music_player/",
-    "code": "https://github.com/bhatiaarpit/Vanify_Online_Music_player"
   }
 ]

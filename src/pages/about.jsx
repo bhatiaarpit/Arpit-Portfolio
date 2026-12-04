@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import GitHubCalendar from "react-github-calendar";
@@ -10,7 +11,7 @@ import { TbBrandThreejs } from "react-icons/tb";
 
 import avatar from "../assets/avatar.png";
 import spaceBg from "../assets/space-bg.webp";
-import outsideSlides from "../data/outsideCode.json";
+import outsideSlides from "../data/outsidecode.json";
 
 const GITHUB_USER = "bhatiaarpit";
 
@@ -19,10 +20,10 @@ const GITHUB_USER = "bhatiaarpit";
 ============================================================ */
 
 const FACTS = [
-  { label: "Based in", value: "Bengaluru, India" },
+  { label: "Based in", value: "Delhi, India" },
   { label: "Role", value: "Full-stack engineer" },
-  { label: "Currently", value: "Working at RecurPay" },
-  { label: "Availability", value: "Open to collaborations" },
+  { label: "Currently", value: "Working at EbizON Digital" },
+  { label: "Availability", value: "Open to work" },
 ];
 
 /* ============================================================
@@ -83,6 +84,10 @@ const Label = ({ children }) => (
   </div>
 );
 
+Label.propTypes = {
+  children: PropTypes.node.isRequired,
+};
+
 /* ============================================================
    TILE
 ============================================================ */
@@ -118,6 +123,12 @@ const Tile = ({ children, className = "", delay = 0 }) => {
   );
 };
 
+Tile.propTypes = {
+  children: PropTypes.node.isRequired,
+  className: PropTypes.string,
+  delay: PropTypes.number,
+};
+
 /* ============================================================
    INTERACTIVE DESCRIPTION WORD
 ============================================================ */
@@ -133,6 +144,11 @@ const InteractiveWord = ({ children, accent = false }) => (
     {children}
   </motion.span>
 );
+
+InteractiveWord.propTypes = {
+  children: PropTypes.node.isRequired,
+  accent: PropTypes.bool,
+};
 
 /* ============================================================
    TECH MARQUEE (3 rows)
@@ -430,7 +446,7 @@ const About = () => {
               <p>
                 I&apos;m Arpit, a{" "}
                 <InteractiveWord accent>full-stack engineer</InteractiveWord> based in
-                Bengaluru. I build thoughtful digital products from idea to execution,
+                Delhi. I build thoughtful digital products from idea to execution,
                 combining <InteractiveWord>engineering</InteractiveWord>,{" "}
                 <InteractiveWord>design</InteractiveWord>, and{" "}
                 <InteractiveWord accent>AI</InteractiveWord> to solve real problems. I
